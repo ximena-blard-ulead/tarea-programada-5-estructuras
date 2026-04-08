@@ -1,0 +1,2 @@
+Defectos, titulo, Tarea, titulo
+Defectos, descripcion, Tarea, descripcion

@@ -1,0 +1,3 @@
+Defectos, descripcion, Tarea, descripcion
+Tarea, descripcion, Requerimiento, criterio de aceptación
+Requerimiento, criterio de aceptación, Defectos, texto_general

@@ -7,6 +7,6 @@ def ejecutar_app():
     detector.cargar_archivo(ruta)
 
     if detector.hay_ciclo():
-        print("Hay dependencias circulares (ciclo detectado).")
+        print("Hay ciclo detectado.")
     else:
-        print("No hay dependencias circulares.")
+        print("No hay ciclo detectado.")
