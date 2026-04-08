@@ -1,12 +1,10 @@
-from logic.DetectorCiclos import DetectorCiclos
+from ui.menu_manager import imprimir_menu
+from ui.controller import procesar_opcion
 
 def ejecutar_app():
-    ruta = input("Ingrese la ruta del archivo: ")
+    opcion = 0
 
-    detector = DetectorCiclos()
-    detector.cargar_archivo(ruta)
-
-    if detector.hay_ciclo():
-        print("Hay ciclo detectado.")
-    else:
-        print("No hay ciclo detectado.")
+    while opcion != "2":
+        imprimir_menu()
+        opcion = input("\nSeleccione la opción:")
+        procesar_opcion(opcion)
